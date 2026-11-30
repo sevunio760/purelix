@@ -121,11 +121,25 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .csw{position:relative;overflow:hidden;background:#101216;border:1px solid #fff3;height:150px}.csp{position:absolute;left:50%;top:0;bottom:0;width:3px;background:#ffc400;z-index:2;transform:translateX(-50%);box-shadow:0 0 12px #ffc400}
 .csr{display:flex;gap:6px;padding:8px 0;will-change:transform;width:max-content}.ctl{flex:0 0 150px;height:134px;background:#1c1f25;border-bottom:4px solid var(--rc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:600 14px Barlow,sans-serif;padding:0 6px;box-sizing:border-box}.ctl i{width:86px;height:34px;border-radius:8px 8px 4px 4px}
 .cso{min-height:64px;margin:16px 0 10px;font:600 22px Barlow,sans-serif}
+.us.usa{cursor:pointer}.us.usa:hover .nm b,.us.usa:focus-visible .nm b{color:#2aa8ff}.us.usa:focus-visible{outline:2px solid #2aa8ff;outline-offset:4px}
+.au{position:fixed;inset:0;z-index:30;background:#000c;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}.au[hidden]{display:none}
+.aub{position:relative;width:min(380px,100%);max-height:100%;overflow:auto;background:#14161a;border:1px solid #fff3;border-top:3px solid #2aa8ff;padding:22px 22px 20px;box-sizing:border-box;color:#e4e8ee;font:500 16px/1.4 Barlow,sans-serif}
+.aub h3{margin:0 0 12px;padding-right:36px;font:700 28px "Barlow Condensed",Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.aux{position:absolute;top:8px;right:8px;width:40px;height:40px;background:0;border:0;color:#aeb6c2;font:400 28px/1 Barlow,sans-serif;cursor:pointer}.aux:hover{color:#fff}
+.aum{margin:0 0 12px;color:#cbd2dc;font-size:15px}
+.aus{display:grid;gap:8px;margin:0 0 4px}
+.aus label{font-size:13px;color:#9aa3b0;letter-spacing:.08em;text-transform:uppercase}
+.aus input{background:#0b0c0f;color:#fff;border:1px solid #fff4;padding:11px 12px;font:600 18px Barlow,sans-serif;width:100%;box-sizing:border-box}.aus input:focus{outline:2px solid #2aa8ff;border-color:#2aa8ff}
+.aus button{background:#2aa8ff;color:#06121e;border:0;padding:12px 16px;min-height:46px;font:700 17px Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}.aus button:hover:not(:disabled){background:#5cbcff}.aus button:disabled{opacity:.5;cursor:wait}
+.aus button.lnk{background:0;color:#8fc9ff;text-transform:none;letter-spacing:0;font-weight:600;min-height:38px;text-decoration:underline}
+.aud{display:flex;align-items:center;gap:10px;margin:14px 0;color:#7c8594;font-size:13px;text-transform:uppercase;letter-spacing:.1em}.aud::before,.aud::after{content:"";flex:1;height:1px;background:#fff2}
+.aur{min-height:20px;margin:8px 0 0;color:#ff9a9a;font-size:14px}
+#au-g,#au-t{display:flex;justify-content:center;min-height:44px}
 </style></head><body>
 <canvas id="hc"></canvas><div id="home" class="home"><div class="hw">
 <div class="hb"><span class="lg"><svg viewBox="0 0 46 22" aria-hidden="true"><path d="M9 0h15l-7 22H2zM28 0h9l-7 22h-9zM40 0h6l-7 22h-6z"/></svg>АПЕКС<b>ГОНКИ</b></span>
 <nav><button class="cur" data-a="home">Главная</button><button data-a="cars">Гараж</button><button data-a="pv">Тюнинг</button><button data-a="shop">Магазин</button><button data-a="trs">Трассы</button><button class="nvo" data-a="online" disabled>Онлайн</button><button data-a="snd" id="sn"></button></nav>
-<div class="us"><span class="av"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="9" r="5"/><path d="M3 23c0-5.5 4.5-8 10-8s10 2.5 10 8"/></svg></span><div class="nm"><b>Гонщик</b><span class="lv-v"></span></div><div class="cr"><b>$</b><span class="cr-v"></span></div></div></div>
+<div class="us"><span class="av"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="9" r="5"/><path d="M3 23c0-5.5 4.5-8 10-8s10 2.5 10 8"/></svg></span><div class="nm"><b class="acc-n">Гонщик</b><span class="lv-v"></span></div><div class="cr"><b>$</b><span class="cr-v"></span></div></div></div>
 <div class="mid"><div class="hm">
 <button class="sel" data-a="race"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5v38"/><rect x="12" y="8" width="28" height="24"/><g><rect x="12" y="8" width="7" height="8"/><rect x="26" y="8" width="7" height="8"/><rect x="19" y="16" width="7" height="8"/><rect x="33" y="16" width="7" height="8"/><rect x="12" y="24" width="7" height="8"/><rect x="26" y="24" width="7" height="8"/></g></svg><div>Гонка<span>Выбери трассу и начни заезд</span></div></button>
 <button data-a="cars"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 31l3.4-10.5C11.2 18 13 17 15 17h18c2 0 3.8 1 4.6 3.5L41 31"/><path d="M5 31h38v8h-6v-4H11v4H5z"/><path d="M16 17l2.5-6h11l2.5 6"/><circle cx="13" cy="27.5" r="1.6"/><circle cx="35" cy="27.5" r="1.6"/></svg><div>Мой гараж<span>Выбери или добавь машину</span></div></button>
@@ -144,7 +158,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 <div id="menu" class="mn" hidden><div class="mw">
 <div class="hb"><span class="lg"><svg viewBox="0 0 46 22" aria-hidden="true"><path d="M9 0h15l-7 22H2zM28 0h9l-7 22h-9zM40 0h6l-7 22h-6z"/></svg>АПЕКС<b>ГОНКИ</b></span>
 <nav><button data-a="home">Главная</button><button data-a="cars" data-t="cars" class="cur">Гараж</button><button data-a="pv" data-t="pv">Тюнинг</button><button data-a="shop" data-t="shop">Магазин</button><button data-a="trs" data-t="trs">Трассы</button><button class="nvo" data-a="online" data-t="online" disabled>Онлайн</button></nav>
-<div class="us"><span class="av"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="9" r="5"/><path d="M3 23c0-5.5 4.5-8 10-8s10 2.5 10 8"/></svg></span><div class="nm"><b>Гонщик</b><span class="lv-v"></span></div><div class="cr"><b>$</b><span class="cr-v"></span></div></div></div>
+<div class="us"><span class="av"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="9" r="5"/><path d="M3 23c0-5.5 4.5-8 10-8s10 2.5 10 8"/></svg></span><div class="nm"><b class="acc-n">Гонщик</b><span class="lv-v"></span></div><div class="cr"><b>$</b><span class="cr-v"></span></div></div></div>
 <div class="mb">
 <div class="pl2">
 <section id="t-cars" class="tp"><h2>Машина</h2><div id="cars"></div>
@@ -158,7 +172,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 <label>Шины<select id="fm"><option value=".95">Дорожные</option><option value="1.1" selected>Спортивные</option><option value="1.3">Слики</option></select></label>
 <label>Цвет<input id="fc" type="color" value="#ff6a00"></label>
 <button class="sm" id="fa">Добавить в гараж</button></div></details></section>
-<section id="t-pv" class="tp" hidden><h2>Тюнинг</h2><div id="st"></div><label class="sl">Чувствительность руля: <b id="vsens"></b><input type="range" id="rsens" min="60" max="220" step="10"></label><div id="sl"></div><label class="sl">Цвет кузова<input type="color" id="pc"></label></section>
+<section id="t-pv" class="tp" hidden><h2>Тюнинг</h2><div id="st"></div><label class="sl">Руль и поворотливость: <b id="vsens"></b><input type="range" id="rsens" min="60" max="300" step="10"></label><div id="sl"></div><label class="sl">Цвет кузова<input type="color" id="pc"></label></section>
 <section id="t-shop" class="tp" hidden><h2>Магазин <span class="bal">$<span class="cr-v"></span></span></h2><div id="shl"></div><details id="adm" hidden><summary>Владелец: выдать эксклюзив</summary><div class="form"><input id="adi" placeholder="ID игрока (u_…)" autocomplete="off"><select id="adc"></select><div><button class="sm" id="adg">Выдать</button> <button class="sm" id="adr">Отозвать</button></div></div></details></section>
 <section id="t-online" class="tp" hidden><h2>Онлайн <span class="bal" id="onc"></span></h2>
 <div id="on0"><label class="sl">Твой ник<input id="nk" maxlength="16" placeholder="Гонщик" autocomplete="off"></label>
@@ -176,6 +190,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 </div>
 <div class="mf"><button class="sm" data-a="home">← Назад <kbd>Esc</kbd></button><span class="mut2" id="mh">Тяни машину, чтобы повернуть · <kbd>←</kbd><kbd>→</kbd> смена машины</span><button class="big" id="go">Старт против 3 ботов</button><button class="big" id="buy" hidden></button></div>
 </div></div>
+<div id="au" class="au" hidden role="dialog" aria-modal="true" aria-labelledby="aut"><div class="aub"><button class="aux" id="aux" type="button" aria-label="Закрыть">×</button><h3 id="aut">Вход</h3><div id="aub"></div></div></div>
 <div id="toast"></div>
 <div id="cs" hidden><div class="csb"><h2 id="cst"></h2><div class="csw"><div class="csp"></div><div class="csr" id="csr"></div></div><div class="cso" id="cso"></div><button class="big" id="csx" hidden>Отлично</button></div></div>
 <div id="game" hidden><canvas id="gl"></canvas><canvas id="c"></canvas><button id="x">В гараж</button>
@@ -228,7 +243,8 @@ const TR=[
 {n:'Серпантин',d:'Техничная, много поворотов',p:[[-350,0],[-250,-150],[-80,-100],[0,-220],[180,-230],[300,-120],[250,0],[330,120],[180,220],[0,150],[-120,230],[-300,150]]},
 {n:'Автодром',d:'Длинные прямые, тяжёлые торможения',p:[[-400,-100],[-100,-120],[300,-120],[420,-20],[350,80],[200,60],[100,160],[-100,200],[-300,180],[-420,80]]}];
 let CAR=1,TI=0,T,R=null,MUTE=false,AC,OS,GN;
-const TU={pw:0,ms:0,tr:0,ae:0,gr:0,br:100,sp:0};let MD='r';try{if(localStorage.getItem('md')=='d')MD='d'}catch(e){}let SENS=1.4;try{const v=+localStorage.getItem('sens');if(v>=.6&&v<=2.2)SENS=v}catch(e){}
+const TU={pw:0,ms:0,tr:0,ae:0,gr:0,br:100,sp:0};let MD='r';try{if(localStorage.getItem('md')=='d')MD='d'}catch(e){}let SENS=1.8;try{const v=+localStorage.getItem('sens2');if(v>=.6&&v<=3)SENS=v}catch(e){}
+const GK=()=>R&&R.on?1.32:Math.max(.85,1+.4*(SENS-1));
 const SL=[['pw','Мощность двигателя',0,60,5,'%'],['ms','Масса (облегчение/утяжеление)',-25,15,5,'%'],['tr','Сцепление шин',-10,30,5,'%'],['ae','Прижимная сила (антикрыло)',0,10,1,''],['gr','Передаточное: разгон ← → макс. скорость',-10,10,1,''],['br','Тормоза',80,140,10,'%'],['sp','Подвеска: мягче ← → жёстче',-5,5,1,'']];
 class SndCore{
 constructor(sr){this.sr=sr;this.isr=1/sr;this.s=2463534242;this.E=[];this.V=[];this.q=null;this.mvS=0;this.mvT=1;
@@ -362,7 +378,7 @@ $('#pc').oninput=e=>{CARS[CAR].col=e.target.value;renderCars();upd()};
 $('#sl').innerHTML=SL.map(([k,l,a,b,s])=>`<label class="sl">${l}: <b id="v${k}"></b><input type="range" id="r${k}" min="${a}" max="${b}" step="${s}" value="${TU[k]}"></label>`).join('');
 SL.forEach(([k])=>$('#r'+k).oninput=e=>{TU[k]=+e.target.value;upd()});
 {const m=$('#md');m.value=MD;$('#lp').disabled=MD=='d';m.onchange=()=>{MD=m.value;$('#lp').disabled=MD=='d';try{localStorage.setItem('md',MD)}catch(e){}goUi();home()}}
-{const r=$('#rsens'),f=()=>$('#vsens').textContent=Math.round(SENS*100)+'%';r.value=Math.round(SENS*100);f();r.oninput=e=>{SENS=+e.target.value/100;f();try{localStorage.setItem('sens',SENS)}catch(x){}}}
+{const r=$('#rsens'),f=()=>$('#vsens').textContent=Math.round(SENS*100)+'%';r.value=Math.round(SENS*100);f();r.oninput=e=>{SENS=+e.target.value/100;f();try{localStorage.setItem('sens2',SENS)}catch(x){}}}
 function upd(){const c=CARS[CAR],s=spec(c,TU),p=perf(s),hp=Math.round(c.hp*(1+TU.pw/100));
 SL.forEach(([k,,,,,u])=>$('#v'+k).textContent=(TU[k]>0&&u=='%'&&k!='br'?'+':'')+TU[k]+u);
 const rows=[['Мощность',hp+' л.с.',hp/800],['Масса',Math.round(s.m)+' кг',s.m/2200],['Макс. скорость',Math.round(p.top)+' км/ч',p.top/350],['0–100 км/ч',(p.t100?p.t100.toFixed(1):'—')+' с',p.t100?1-p.t100/15:0],['Сцепление',s.mu.toFixed(2),s.mu/1.7]];
@@ -422,7 +438,7 @@ if(i.thr)F=force(s,av,mu)*(c.off?.8:1);if(i.hb)Fb+=cap*.2;
 const rr=(c.off?.07:.015)*s.m*G,drag=.6*s.cda*vf*Math.abs(vf),sg=Math.tanh(vf*3),spin=i.thr&&F>=mu*N*s.share*.97&&av<35;
 const af=(F-sg*(Fb+rr)-drag)/s.m,used=Math.min(1,(Math.abs(F)+Fb)/cap),aB=cap/s.m*Math.sqrt(1-.55*used*used)*(spin?.8:1),aL=aB*(i.hb?.45:1);let al=CL(-vl*9,-aL,aL);
 const sk=c.pl?SENS:1,dl=i.st*.5*sk/(1+av/(16*sk)),ym=aL/Math.max(av,4)*(i.hb?2.2:1);let yw=CL(vf*Math.tan(dl)/s.L,-ym,ym);
-if(c.pl){const d=drift(c,i,dt,vf,vl,av,F,mu,N,aB,dl);al=d[0];yw=d[1]}else c.dr=0;
+if(c.pl){const d=drift(c,i,dt,vf,vl,av,F,mu,N,aB*GK(),dl);al=d[0];yw=d[1]}else c.dr=0;
 c.w+=(yw-c.w)*Math.min(1,dt*s.yr*sk);
 vf+=(af-(c.sc||0))*dt;vl+=al*dt;if(av<.3&&!i.thr&&!i.brk){vf*=.9;vl*=.9}
 c.vx=vf*cs-vl*sn;c.vy=vf*sn+vl*cs;c.h+=(c.w+c.iw)*dt;c.iw*=Math.exp(-dt*2.6);c.x+=c.vx*dt;c.y+=c.vy*dt;
@@ -859,8 +875,8 @@ $('#otr').innerHTML=TR.map((t,i)=>`<option value="${i}">${t.n}</option>`).join('
 if(NET.room){NET.room.onPeers(lobChange,()=>{NET.room=null;netUi()});NET.room.presence({g:1,n:clean(NICK,16)}).catch(()=>{})}
 netUi();if(NET.db){lbInit();entInit()}renderShop();renderLb()}
 function netUi(){const on=!!NET.room;document.querySelectorAll('.nvo').forEach(b=>{b.disabled=!on;if(b.classList.contains('pl'))b.textContent=on?'Играть ›':'Недоступно'});
-document.querySelectorAll('.ons').forEach(e=>e.textContent=on?'Комнаты и заезды с друзьями':'Недоступно: нужен вход в аккаунт');
-document.querySelectorAll('.ons2').forEach(e=>e.textContent=on?(NET.lob.length||1)+' в сети · комнаты по коду':'Недоступно: нужен вход в аккаунт');renderOnline()}
+document.querySelectorAll('.ons').forEach(e=>e.textContent=on?'Комнаты и заезды с друзьями':(window.__acc?'Онлайн-комнаты работают только в claude.ai':'Недоступно: нужен вход в аккаунт'));
+document.querySelectorAll('.ons2').forEach(e=>e.textContent=on?(NET.lob.length||1)+' в сети · комнаты по коду':(window.__acc?'Онлайн-комнаты работают только в claude.ai':'Недоступно: нужен вход в аккаунт'));renderOnline()}
 function lobChange(ch){NET.lob=ch.peers.filter(p=>p.presence.g);netUi()}
 const newCode=()=>{const A='abcdefghjkmnpqrstuvwxyz23456789';let s='';for(let i=0;i<4;i++)s+=A[Math.floor(Math.random()*A.length)];return s};
 async function netJoin(code,mk){if(!NET.room||NET.rm||NET.busy)return;code=clean(code,8).toLowerCase().replace(/[^a-z0-9]/g,'');if(code.length!=4)return toast('Код состоит из 4 символов');
@@ -929,8 +945,71 @@ if(c.first==null||Math.hypot(ex-c.x,ey-c.y)>12){c.x=ex;c.y=ey;c.h=c.thd;c.first=
 c.vx=c.tvx;c.vy=c.tvy;c.iw=0}}
 function resList(){const r=rank();$('#rl').innerHTML=r.map(c=>`<li${c.pl?' style="font-weight:700"':''}>${c.pl?'Ты: ':''}${c.nick?esc(c.nick)+' · ':''}${esc(c.c.n)}${c.fin!=null?', '+fmt(c.fin):', в пути'}</li>`).join('')}
 {const u2=upd;upd=()=>{u2();netCar()}}
+/* ---- account: Google / Telegram / e-mail. Works only where /api exists (Vercel); elsewhere the game stays as it was. ---- */
+const SYNC=['prog','own','sel','mycars','sens2','md','nick','shop1','dbest0','dbest1','dbest2'],ACC={cfg:null,user:null,dirty:0,t:0,applying:0,step:0,em:'',busy:0,stat:'',gl:0};
+const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+async function acApi(p,body,method){const r=await fetch('/api/'+p,{method:method||(body?'POST':'GET'),headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):void 0,credentials:'same-origin',cache:'no-store'});let j=null;try{j=await r.json()}catch(e){}if(!j)throw Object.assign(new Error('no-api'),{noApi:1});if(!r.ok)throw Object.assign(new Error(j.error||'Ошибка'),{status:r.status});return j}
+try{const si=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){si.call(this,k,v);if(ACC.user&&!ACC.applying&&SYNC.includes(k))acDirty()}}catch(e){}
+function acDirty(){ACC.dirty=1;clearTimeout(ACC.t);ACC.t=setTimeout(acPush,5000)}
+const acOn=()=>!!(ACC.cfg&&ACC.cfg.save&&ACC.user);
+function acLocal(){const o={};for(const k of SYNC){const v=lsg(k);if(v!=null)o[k]=v}return o}
+function acStat(m){ACC.stat=m;const e=$('#aus');if(e)e.textContent=m}
+async function acPush(){if(!acOn())return false;clearTimeout(ACC.t);const d=acLocal();if(!d.prog)return false;try{const r=await acApi('save',{data:d},'PUT');lss('acc_id',ACC.user.id);lss('acc_ts',String(r.ts));ACC.dirty=0;acStat('Прогресс сохранён на сервере');return true}catch(e){acStat('Не удалось сохранить прогресс');return false}}
+function acApply(d,ts){ACC.applying=1;for(const k of SYNC){try{if(typeof d[k]==='string')localStorage.setItem(k,d[k]);else localStorage.removeItem(k)}catch(e){}}lss('acc_id',ACC.user.id);lss('acc_ts',String(ts||0));location.reload()}
+/* which copy wins: the one with more XP (it only grows); equal -> keep local if changed, else the newer server copy */
+async function acPull(){if(!acOn())return;let s;try{s=await acApi('save')}catch(e){return}
+let lx=0;try{lx=+JSON.parse(lsg('prog')||'{}').xp||0}catch(e){}
+const id=ACC.user.id,lid=lsg('acc_id'),mine=lid===id,lts=+lsg('acc_ts')||0;
+if(lid&&!mine)return acApply(s.data||{},s.ts||0);
+if(!s.data){if(lsg('prog'))await acPush();return}
+let sx=0;try{sx=+JSON.parse(s.data.prog).xp||0}catch(e){}
+if(sx>lx)return acApply(s.data,s.ts);
+if(sx<lx||ACC.dirty)return acPush();
+if(!mine||s.ts>lts)return acApply(s.data,s.ts);
+acStat('Прогресс синхронизирован')}
+async function acInit(){try{ACC.cfg=await acApi('config')}catch(e){ACC.cfg=null;return}
+window.__acc=1;try{netUi()}catch(e){}
+try{ACC.user=(await acApi('me')).user}catch(e){}
+acUi();if(ACC.user)acPull()}
+function acUi(){const c=ACC.cfg,on=!!c&&!!(c.google||c.telegram||c.email);document.querySelectorAll('.us').forEach(e=>{e.classList.toggle('usa',on);if(on){e.title=ACC.user?'Аккаунт':'Войти';e.setAttribute('role','button');e.tabIndex=0}});
+document.querySelectorAll('.acc-n').forEach(e=>e.textContent=ACC.user?ACC.user.name:on?'Войти':'Гонщик')}
+async function acLogin(u){ACC.user=u;ACC.step=0;acUi();toast('Вы вошли: '+u.name);
+if(!lsg('nick')){const n=clean(u.name,16);if(n){ACC.applying=1;NICK=n;lss('nick',n);ACC.applying=0;const e=$('#nk');if(e)e.value=n}}
+await acPull();acRender()}
+async function acPost(p,b){if(ACC.busy)return;ACC.busy=1;acErr('');try{const j=await acApi(p,b);ACC.busy=0;await acLogin(j.user)}catch(e){ACC.busy=0;acErr(e.noApi?'Сервер входа недоступен':e.message||'Ошибка входа')}}
+window.acTg=u=>acPost('auth/telegram',u);
+function acErr(m){const e=$('#aur');if(e)e.textContent=m||''}
+const AVIA={google:'Google',telegram:'Telegram',email:'почта'};
+function acRender(){const b=$('#aub'),c=ACC.cfg||{};if(!b)return;
+if(ACC.user){$('#aut').textContent='Аккаунт';b.innerHTML=`<p class="aum"><b>${esc(ACC.user.name)}</b><br>Вход: ${AVIA[ACC.user.via]||''}${ACC.user.email?' · '+esc(ACC.user.email):''}</p><p class="aum" id="aus">${esc(c.save?ACC.stat||'Прогресс сохраняется на сервере автоматически.':'Хранилище на сервере не подключено: прогресс остаётся в этом браузере.')}</p><div class="aus">${c.save?'<button id="aup">Сохранить сейчас</button>':''}<button class="lnk" id="auo">Выйти</button></div><p class="aur" id="aur" role="alert"></p>`;
+const p=$('#aup');if(p)p.onclick=()=>acPush();$('#auo').onclick=acOut;return}
+$('#aut').textContent='Вход';const parts=[];
+if(c.google)parts.push('<div class="aus"><div id="au-g"></div></div>');
+if(c.telegram)parts.push('<div class="aus"><div id="au-t"></div></div>');
+if(c.email)parts.push(ACC.step?`<div class="aus"><p class="aum">Код отправлен на <b>${esc(ACC.em)}</b>. Он действует 10 минут.</p><label for="auc">Код из письма</label><input id="auc" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456"><button id="auv">Войти</button><button class="lnk" id="aub2">Другая почта</button></div>`:`<div class="aus"><label for="aue">Почта</label><input id="aue" type="email" autocomplete="email" placeholder="you@example.com" value="${esc(ACC.em)}"><button id="aug">Получить код</button></div>`);
+b.innerHTML=`<p class="aum">${c.save?'Прогресс сохранится на сервере и откроется на любом устройстве.':'Вход создаёт профиль. Прогресс остаётся в этом браузере.'}</p>`+(parts.length?parts.join('<div class="aud">или</div>'):'<p class="aum">Вход ещё не настроен владельцем игры.</p>')+'<p class="aur" id="aur" role="alert"></p>';
+const g=$('#aug'),v=$('#auv'),e=$('#aue'),k=$('#auc');
+if(g){const go=async()=>{const m=e.value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(m))return acErr('Проверь адрес почты');if(ACC.busy)return;ACC.busy=1;g.disabled=true;acErr('');try{await acApi('auth/email-start',{email:m});ACC.em=m;ACC.step=1;ACC.busy=0;acRender();const c2=$('#auc');if(c2)c2.focus()}catch(x){ACC.busy=0;g.disabled=false;acErr(x.noApi?'Сервер входа недоступен':x.message)}};g.onclick=go;e.onkeydown=ev=>{if(ev.key=='Enter')go()}}
+if(v){const go=()=>{const m=k.value.replace(/\s/g,'');if(!/^\d{6}$/.test(m))return acErr('Введи 6 цифр из письма');acPost('auth/email-verify',{email:ACC.em,code:m})};v.onclick=go;k.onkeydown=ev=>{if(ev.key=='Enter')go()};$('#aub2').onclick=()=>{ACC.step=0;acRender()}}
+if(c.google)acG();if(c.telegram)acT()}
+function acG(){const put=()=>{const el=$('#au-g');if(!el||!window.google||!google.accounts)return;if(!ACC.gi){ACC.gi=1;google.accounts.id.initialize({client_id:ACC.cfg.google,callback:r=>acPost('auth/google',{credential:r.credential})})}google.accounts.id.renderButton(el,{theme:'filled_black',size:'large',text:'continue_with',locale:'ru',width:Math.min(316,innerWidth-80)})};
+if(window.google&&google.accounts)return put();if(ACC.gl)return;ACC.gl=1;const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=put;s.onerror=()=>{ACC.gl=0;const el=$('#au-g');if(el)el.innerHTML='<p class="aum">Google не загрузился. Проверь соединение.</p>'};document.head.appendChild(s)}
+function acT(){const el=$('#au-t');if(!el)return;const s=document.createElement('script');s.async=true;s.src='https://telegram.org/js/telegram-widget.js?22';s.dataset.telegramLogin=ACC.cfg.telegram;s.dataset.size='large';s.dataset.radius='4';s.dataset.userpic='false';s.dataset.onauth='acTg(user)';s.onerror=()=>{el.innerHTML='<p class="aum">Telegram не загрузился. Проверь соединение.</p>'};el.appendChild(s)}
+async function acOut(){if(ACC.busy)return;ACC.busy=1;if(ACC.dirty&&!(await acPush())&&!confirm('Не удалось сохранить прогресс на сервер. Всё равно выйти? Изменения с последнего сохранения пропадут.')){ACC.busy=0;return}
+try{await acApi('logout',{})}catch(e){}
+ACC.applying=1;for(const k of SYNC)try{localStorage.removeItem(k)}catch(e){}try{localStorage.removeItem('acc_id');localStorage.removeItem('acc_ts')}catch(e){}location.reload()}
+let acFocus=null;
+function acOpen(){if(!ACC.cfg||!(ACC.cfg.google||ACC.cfg.telegram||ACC.cfg.email))return;acFocus=document.activeElement;ACC.stat='';$('#au').hidden=false;acRender();const f=$('#au input,#au button:not(.aux)');if(f&&f.id!='aup')f.focus()}
+function acClose(){const m=$('#au');if(m&&!m.hidden){m.hidden=true;if(acFocus&&acFocus.focus)acFocus.focus()}}
+addEventListener('keydown',e=>{const m=$('#au');if(!m||m.hidden)return;if(e.code=='Escape'){e.preventDefault();e.stopImmediatePropagation();acClose();return}if(e.code=='Tab'){const f=[...m.querySelectorAll('input,button:not(:disabled),a[href]')].filter(x=>x.offsetParent);if(f.length){const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i==f.length-1){e.preventDefault();f[0].focus()}}}if(!m.contains(e.target))e.stopImmediatePropagation()},true);
+addEventListener('keyup',e=>{const m=$('#au');if(m&&!m.hidden&&!m.contains(e.target))e.stopImmediatePropagation()},true);
+for(const t of['keydown','keyup'])$('#au').addEventListener(t,e=>e.stopPropagation());
+$('#au').onclick=e=>{if(e.target.id=='au')acClose()};$('#aux').onclick=acClose;
+document.querySelectorAll('.us').forEach(e=>{e.onclick=acOpen;e.onkeydown=ev=>{if(ev.key=='Enter'||ev.key==' '){ev.preventDefault();ev.stopPropagation();acOpen()}}});
+addEventListener('pagehide',()=>{if(ACC.dirty&&acOn()){try{const d=acLocal();if(d.prog)navigator.sendBeacon('/api/save',new Blob([JSON.stringify({data:d})],{type:'application/json'}))}catch(e){}}});
+
 const u0=upd;upd=()=>{u0();if(!$('#home').hidden)home();if(!$('#menu').hidden)menu2()};
 try{const sn=localStorage.getItem('sel'),k=CARS.findIndex(c=>c.n==sn);if(k>=0&&isOwn(k))CAR=k}catch(e){}if(!isOwn(CAR))CAR=0;
 try{if(!localStorage.getItem('shop1')){PR.cr+=15000;localStorage.setItem('prog',JSON.stringify(PR));localStorage.setItem('shop1','1');setTimeout(()=>toast('Магазин открыт! Дарим $15 000 на первую покупку.'),1200)}}catch(e){}
-$('#pc').value=CARS[CAR].col;renderCars();tab('cars');setBg();upd();home();netInit();
+$('#pc').value=CARS[CAR].col;renderCars();tab('cars');setBg();upd();home();netInit();acInit();
 </script></body></html>
